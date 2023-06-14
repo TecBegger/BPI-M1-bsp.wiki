@@ -2,10 +2,10 @@ Welcome to the BPI-M1-bsp wiki!
 
 # 1. 编译环境搭建问题
 ## 14.04 安装环境命令，使用Android的
-sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip
+    sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip
 
 ## 18.04
-sudo apt-get install git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
+    sudo apt-get install git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
 
 # 2. vim异常的问题
 在ubuntu下， vi 在编辑模式下使用方向键时没有移动光标，而是在出现 [A [B [C [D 之类的字母乱码。编辑错误的话，就连退格键(Backspace键)都使用不了，只能用Delete来删除。
@@ -28,10 +28,22 @@ set backspace=2
 
 首先，要先卸掉旧版的vi，输入以下命令：
 
-sudo apt-get remove vim-common
+    sudo apt-get remove vim-common
 
 然后安装full版的vim，输入命令：
 
-sudo apt-get install vim
+    sudo apt-get install vim
 
 这样安装好了之后，我们在编辑文件的时候依然是使用“vi”命令来启动新装的vim，但是操作起来比tiny更加方便了。
+
+# 3. 编译错误逐个排查
+
+## 3.1 permission错误
+可能是下载代码和编译时候的用户不一致所致
+    sudo chgrp -R 当前用户 目录名称
+    sudo chown -R 当前用户 目录名称
+
+## 3.2 找不到GCC错误
+
+## 3.3 找不到compiler-gcc7.h
+    cp linux-sunxi/include/linux/compiler-gcc5.h linux-sunxi/include/linux/compiler-gcc7.h
