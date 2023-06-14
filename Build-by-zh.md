@@ -44,6 +44,9 @@ set backspace=2
     sudo chown -R 当前用户 目录名称
 
 ## 3.2 找不到GCC错误
+    Makefile文件修改
+    #K_CROSS_COMPILE=$(CROSS_COMPILE)
+    K_CROSS_COMPILE=$(NEW_CROSS_COMPILE)
 
 ## 3.3 找不到compiler-gcc7.h
     cp linux-sunxi/include/linux/compiler-gcc5.h linux-sunxi/include/linux/compiler-gcc7.h
