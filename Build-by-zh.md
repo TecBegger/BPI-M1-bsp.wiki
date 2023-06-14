@@ -1,16 +1,16 @@
 Welcome to the BPI-M1-bsp wiki!
 
-#1. 编译环境搭建问题
-##14.04 安装环境命令，使用Android的
+# 1. 编译环境搭建问题
+## 14.04 安装环境命令，使用Android的
 sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev libxml2-utils xsltproc unzip
 
-##18.04
+## 18.04
 sudo apt-get install git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
 
-#2. vim异常的问题
+# 2. vim异常的问题
 在ubuntu下， vi 在编辑模式下使用方向键时没有移动光标，而是在出现 [A [B [C [D 之类的字母乱码。编辑错误的话，就连退格键(Backspace键)都使用不了，只能用Delete来删除。
 
-##方法一：编辑/etc/vim/vimrc.tiny文件
+## 方法一：编辑/etc/vim/vimrc.tiny文件
 
 root权限下打开 /etc/vim/vimrc.tiny 文件，将“compatible”改成“nocompatible”非兼容模式：
 
@@ -22,7 +22,7 @@ set backspace=2
 
 就可以解决问题了。这个时候，无论对于哪个用户，使用vi都能很方便的按照我们的习惯去编辑文件了。
 
-##方法二：安装vim full版本
+## 方法二：安装vim full版本
 
 由于ubuntu预安装的是tiny版本，所以会导致我们在使用上的产生上述的不便。但是，我们安装了vim的full版本之后，键盘的所有键在vi下就很正常了。
 
