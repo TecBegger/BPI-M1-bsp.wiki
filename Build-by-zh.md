@@ -7,6 +7,8 @@ Welcome to the BPI-M1-bsp wiki!
 ## 18.04
     sudo apt-get install git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 libncurses5 lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
 
+## 缺少uboot编译相关的命令
+    apt-get install git build-essential libncurses5-dev u-boot-tools uboot-mkimage
 # 2. vim异常的问题
 在ubuntu下， vi 在编辑模式下使用方向键时没有移动光标，而是在出现 [A [B [C [D 之类的字母乱码。编辑错误的话，就连退格键(Backspace键)都使用不了，只能用Delete来删除。
 
