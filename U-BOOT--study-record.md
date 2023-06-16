@@ -10,6 +10,5 @@ board_init_f 函数在 common/board_f.c
 先看看env是怎么来的，env/mmc.c 中间，CONFIG_ENV_OFFSET_REDUND没有定义。
 include/configs/sunxi-common.h 中CONFIG_EXTRA_ENV_SETTINGS 定义了大量的系统环境变量
 
-    
-    //common/board_r.c
-    board_init_r
+
+#if CONFIG_IS_ENABLED(MMC_TINY) 这个宏是关闭的
