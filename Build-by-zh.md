@@ -1,14 +1,11 @@
-Welcome to the BPI-M1-bsp wiki!
+
 
 # 1. 编译环境搭建问题
-## 14.04 安装环境命令，使用Android的
+## 14.04 安装环境命令
     sudo apt-get install git-core swig python2.7-dev build-essential u-boot-tools
 
-
-
-
-## 缺少uboot编译相关的命令
-    apt-get install git build-essential libncurses5-dev  uboot-mkimage
+接着还要报一个错误，说找不到binman.py,懒得折腾了，mv tools/binman/binman.py tools/binman/binman 强行解决。
+实际上去看binman这个脚本，他就是直接调用了binman.py
 
 # 2. vim异常的问题
 在ubuntu下， vi 在编辑模式下使用方向键时没有移动光标，而是在出现 [A [B [C [D 之类的字母乱码。编辑错误的话，就连退格键(Backspace键)都使用不了，只能用Delete来删除。
