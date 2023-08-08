@@ -2,7 +2,7 @@
 
 # 1. 编译环境搭建问题
 ## 14.04 安装环境命令
-    sudo apt-get install git-core swig python2.7-dev build-essential u-boot-tools bison flex texinfo vim
+    sudo apt-get install git-core swig python2.7-dev build-essential u-boot-tools bison flex texinfo vim ncurses-dev
 
 接着还要报一个错误，说找不到binman.py,懒得折腾了，mv tools/binman/binman.py tools/binman/binman 强行解决。
 实际上去看binman这个脚本，他就是直接调用了binman.py
